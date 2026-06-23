@@ -28,9 +28,16 @@ Fake and AI-generated takedown notices are surging — weaponized to delete legi
 
 ## Platform-specific guides
 
-- [YouTube](https://dmca-triage.pages.dev/youtube) · [TikTok](https://dmca-triage.pages.dev/tiktok) · [Twitch](https://dmca-triage.pages.dev/twitch) · [Instagram](https://dmca-triage.pages.dev/instagram) · [Facebook](https://dmca-triage.pages.dev/facebook) · [SoundCloud](https://dmca-triage.pages.dev/soundcloud)
+- [YouTube](https://dmca-triage.pages.dev/youtube) · [TikTok](https://dmca-triage.pages.dev/tiktok) · [Twitch](https://dmca-triage.pages.dev/twitch) · [Instagram](https://dmca-triage.pages.dev/instagram) · [Facebook](https://dmca-triage.pages.dev/facebook) · [SoundCloud](https://dmca-triage.pages.dev/soundcloud) · [X (Twitter)](https://dmca-triage.pages.dev/x) · [Patreon](https://dmca-triage.pages.dev/patreon) · [Vimeo](https://dmca-triage.pages.dev/vimeo) · [Pinterest](https://dmca-triage.pages.dev/pinterest) · [Kick](https://dmca-triage.pages.dev/kick) · [Medium](https://dmca-triage.pages.dev/medium)
 
-- [Shopify](https://dmca-triage.pages.dev/shopify) · [Etsy](https://dmca-triage.pages.dev/etsy) · [Amazon](https://dmca-triage.pages.dev/amazon) · [eBay](https://dmca-triage.pages.dev/ebay) · [Gumroad](https://dmca-triage.pages.dev/gumroad) · [Substack](https://dmca-triage.pages.dev/substack)
+- [Shopify](https://dmca-triage.pages.dev/shopify) · [Etsy](https://dmca-triage.pages.dev/etsy) · [Amazon](https://dmca-triage.pages.dev/amazon) · [eBay](https://dmca-triage.pages.dev/ebay) · [Gumroad](https://dmca-triage.pages.dev/gumroad) · [Substack](https://dmca-triage.pages.dev/substack) · [Redbubble](https://dmca-triage.pages.dev/redbubble)
+
+## Spot fake & scam notices
+
+- [Copyright notice asking for money?](https://dmca-triage.pages.dev/copyright-notice-asking-for-money) — why a payment demand means scam.
+- [Is this DMCA email fake / phishing?](https://dmca-triage.pages.dev/fake-dmca-email) — how to tell, and not to click the link.
+- [AI-generated DMCA notices](https://dmca-triage.pages.dev/ai-generated-dmca) — spotting the fakes when the prose is flawless.
+- [Got a strike but used no copyrighted material?](https://dmca-triage.pages.dev/copyright-strike-didnt-use-copyrighted-material) — false claims & mismatches.
 
 ## Disclaimer
 
